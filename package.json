@@ -2,6 +2,10 @@
   "name": "@lvce-editor/command",
   "version": "0.0.0-dev",
   "description": "Command module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lvce-editor/command.git"
+  },
   "main": "src/index.js",
   "type": "module",
   "types": "src/index.d.ts",
